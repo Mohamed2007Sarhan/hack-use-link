@@ -16,7 +16,7 @@ A modern, sleek graphical user interface (GUI) application for the Flask file re
 
 ## 🎨 GUI Interface
 
-![GUI Preview](https://placehold.co/800x600/000000/4fc3f7?text=Flask+File+Receiver+GUI)
+![GUI Preview](img/Screenshot%202025-10-28%20152233.png)
 
 *Modern dark theme with intuitive controls and real-time status indicators*
 
@@ -113,5 +113,6 @@ For issues or feature requests:
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
+
 
 *Made with ❤️ for secure file sharing*
