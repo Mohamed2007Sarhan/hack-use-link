@@ -10,9 +10,9 @@ import re
 class FlaskAppGUI:
     def __init__(self, root):
         self.root = root
-        self.root.title("Flask File Receiver App")
+        self.root.title("File Receiver App")
         self.root.geometry("950x850")
-        self.root.resizable(True, True)
+        self.root.resizable(False, False)
         self.root.configure(bg='#000000')
         
         # Create gradient background effect
@@ -194,7 +194,7 @@ class FlaskAppGUI:
         title_frame = ttk.Frame(main_frame, style='Header.TFrame')
         title_frame.grid(row=0, column=0, columnspan=2, sticky="ew", pady=(0, 25))
         
-        title_label = ttk.Label(title_frame, text="FLASK FILE RECEIVER", style='Title.TLabel')
+        title_label = ttk.Label(title_frame, text="FILE RECEIVER", style='Title.TLabel')
         title_label.pack(pady=10)
         
         # Header separator with gradient effect
@@ -593,4 +593,5 @@ if __name__ == "__main__":
     root = tk.Tk()
     app = FlaskAppGUI(root)
     root.protocol("WM_DELETE_WINDOW", app.exit_app)
+
     root.mainloop()
